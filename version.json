@@ -1,11 +1,11 @@
 {
-  "version": "3.0.23",
-  "zip_url": "https://github.com/tbinici25-Bjk/SecuriSite-Updates/releases/download/v3.0.23/SecuriSite-Update-3.0.23.zip",
-  "sha256": "75e919aed26d9b9befeab7811bc9c9b98f356bf3c92e826b8f8467b05fbbd3d9",
-  "imza": "MpOiQmo+Kia3p/6ONuilYj8+kzItQISCQA03I4TfyyjYrpycmWv9zACjZ1JXz/cMEGAiHguAaSfF+oyBRH46CA==",
-  "notes": "Taksi / Ogrenci Servisi: kutu secilir, Giris Kaydini Olustur ile kaydedilir",
+  "version": "3.0.24",
+  "zip_url": "https://github.com/tbinici25-Bjk/SecuriSite-Updates/releases/download/v3.0.24/SecuriSite-Update-3.0.24.zip",
+  "sha256": "be60a3ce5e0127522d105c0e54f8b5ede3bd36d11753621f5ddfe1ba9f36c84b",
+  "imza": "J9aPIJK5Tdeik0YxCnrHjipdg8e7ro+Hbmqu3MFWccP16X5l/Dy64JunTJiVH0mwMskJqiUjjNbk/2LisWm/DA==",
+  "notes": "v3.0.24 herkese acildi",
   "zorunlu": false,
-  "hemen": true,
+  "hemen": false,
   "node_modules": false,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
 }
