@@ -1,11 +1,11 @@
 {
-  "version": "3.0.32",
-  "zip_url": "https://github.com/tbinici25-Bjk/SecuriSite-Updates/releases/download/v3.0.32/SecuriSite-Update-3.0.32.zip",
-  "sha256": "444b0c2aea1f568e3f386b57a204109536168245889ce8b108bc944f1f312999",
-  "imza": "/X7TfiAoeLfzJiwqqSTGTCgq1GPFs4RWSlVO4xSLyo/JPw1YGvE35dnn0IgIQvIe+LZ7hrQdaTvQll6VU3EQAg==",
-  "notes": "v3.0.32 herkese acildi",
+  "version": "3.0.35",
+  "zip_url": "https://github.com/tbinici25-Bjk/SecuriSite-Updates/releases/download/v3.0.35/SecuriSite-Update-3.0.35.zip",
+  "sha256": "54b6c9f2ce9f7f8c02e6b80ced7f7999c1c3d67bebf2006ea42daa6f5bad68e3",
+  "imza": "aHuaXdWLYaVJ9O0ud2yLtv4mf7lMivFQ1ewpnAy1VzrX58/3ymQx8ksIOdtVn/S36OwvKSjUZi6T/xiIvQC9Dg==",
+  "notes": "v3.0.35 herkese acildi",
   "zorunlu": false,
   "hemen": false,
   "node_modules": false,
-  "date": "2026-12-03"
+  "date": "2026-12-17"
 }
